@@ -1,0 +1,29 @@
+Required Knowledge & Experience 
+
+0–3 years of experience in data analysis, software development, or related roles (including internships or academic projects). 
+
+Working knowledge of SQL. 
+
+Basic to intermediate Python skills for data analysis or scripting. 
+
+Familiarity with Databricks, notebooks, or similar analytics platforms. 
+
+Understanding of data lakes and large‑scale data processing concepts. 
+
+Exposure to ETL / ELT pipelines and data workflows. 
+
+Preferred / Plus Skills 
+
+Experience with cloud platforms (Azure, AWS, or GCP). 
+
+Familiarity with AI‑assisted tools (e.g., Copilot, ChatGPT, code assistants, or AI services). 
+
+Exposure to MCP (Model Context Protocol) or similar frameworks for integrating AI models with tools, data, or workflows. 
+
+Basic understanding of machine learning or AI concepts. 
+
+Experience with version control (e.g., Git). 
+
+Exposure to BI or data visualization tools. 
+
+Strong willingness to learn and grow in data, analytics, and AI‑enabled environments.

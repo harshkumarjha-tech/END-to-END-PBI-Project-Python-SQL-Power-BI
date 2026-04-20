@@ -1,0 +1,33 @@
+Dataset Overview
+
+Customer ID: Primary key; uniquely identifies each customer.
+
+Age & Gender: Basic demographic details.
+
+Item Purchased: The most recent item purchased by the customer.
+
+Category: The broader product group to which the item belongs.
+
+Purchase Amount: The amount spent by the customer on the item.
+
+Location: The geographical location where the purchase occurred.
+
+Size, Color, & Season: Specific product attributes.
+
+Review Rating: Customer feedback score.
+
+Subscription Status: Indicates whether the customer is part of a subscription service.
+
+Shipping Type: The delivery method used for the order.
+
+Discount Applied & Promo Code Used: Captures promotional and marketing activity.
+
+Previous Purchases: The total number of times the customer has purchased previously.
+
+Payment Method: The transaction method used by the customer.
+
+Frequency of Purchases: How often the customer shops with us.
+
+Analyst's Note on Data Limitations
+
+At first glance, these constraints might feel like a limitation, but this is exactly how real-world corporate projects function. As an analyst, you rarely receive every single piece of data you desire. This often happens because the client does not track certain metrics, or they are uncomfortable sharing specific details due to privacy concerns and company security policies. Your role is to work with the available data and still deliver valuable, actionable insights.
